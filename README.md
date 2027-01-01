@@ -1,6 +1,6 @@
 # NvidiaCarRace
 
-AI-driven car race with voice-activating instructions — built on a Jetson Nano SBC and a WHEELTEC C30D (STM32F407) motor controller.
+AI-driven car race with voice-activating instructions — built on a Jetson Nano SBC and a WHEELTEC C30D (STM32F407) motor controller. Related to [`robot-ai-one-junior`](https://github.com/HKKoho/robot-ai-one-junior): same AI-suggests/code-checks/robot-acts safety discipline, applied to a Jetson car instead of the LEGO/Pi platform.
 
 ## Hardware (confirmed working)
 
